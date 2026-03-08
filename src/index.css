@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 99%;
+    --foreground: 30 15% 12%;
+    --border: 35 20% 88%;
+    --input: 35 20% 88%;
+    --ring: 30 60% 45%;
+    --radius: 0.75rem;
+    --primary: 30 60% 45%;
+    --primary-foreground: 40 33% 99%;
+    --secondary: 35 20% 95%;
+    --secondary-foreground: 30 15% 20%;
+    --muted: 35 15% 94%;
+    --muted-foreground: 30 10% 50%;
+    --accent: 195 85% 42%;
+    --accent-foreground: 0 0% 100%;
+  }
+
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-warmwhite text-foreground;
+    margin: 0;
+    font-family: "Inter", system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .font-display {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+
+  .font-serif {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #fdf6ec;
+}
+::-webkit-scrollbar-thumb {
+  background: #c8862a;
+  border-radius: 3px;
+}
+
+/* Selection */
+::selection {
+  background-color: #f2dbb0;
+  color: #5a371a;
+}
